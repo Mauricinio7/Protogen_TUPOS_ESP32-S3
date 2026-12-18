@@ -3,7 +3,7 @@
 
 #include <stdint.h>
 
-#include "../../../shared/graphics/DisplayPort.h"
+#include "../../../shared/graphics/DisplayPort.hpp"
 
 namespace tupos {
 

@@ -4,7 +4,7 @@
 #include <Arduino.h>
 #include <ESP32-HUB75-MatrixPanel-I2S-DMA.h>
 
-#include "../../../shared/graphics/DisplayPort.h"
+#include "../../../shared/graphics/DisplayPort.hpp"
 
 namespace tupos {
 

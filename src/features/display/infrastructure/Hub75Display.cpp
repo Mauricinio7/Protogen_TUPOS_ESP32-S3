@@ -1,6 +1,6 @@
 
-#include "Hub75Display.h"
-#include "../config/HardwareConfig.h"
+#include "Hub75Display.hpp"
+#include "../config/HardwareConfig.hpp"
 
 namespace tupos {
 
@@ -34,8 +34,7 @@ bool Hub75Display::begin() {
         pins
     );
 
-    // Configuracion comprobada en Arduino IDE.
-    config.i2sspeed = HUB75_I2S_CFG::HZ_20M;
+    config.i2sspeed = HUB75_I2S_CFG::HZ_10M;
     config.double_buff = false;
 
     panel_ = new MatrixPanel_I2S_DMA(config);

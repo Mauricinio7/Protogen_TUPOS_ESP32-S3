@@ -1,0 +1,100 @@
+{
+  "version": 2,
+  "name": "Classic Protogen",
+  "width": 64,
+  "height": 32,
+  "defaultAnimation": "idle",
+  "layers": [
+    {
+      "id": "eye",
+      "anchor": [24, 12],
+      "color": [84, 220, 255],
+      "fill": true,
+      "stroke": true,
+      "path": [["M", 10, 9], ["Q", 22, -9, 40, 18], ["Q", 22, 10, 10, 9], ["Z"]]
+    },
+    {
+      "id": "mouth",
+      "anchor": [33, 23],
+      "color": [84, 220, 255],
+      "fill": false,
+      "stroke": true,
+      "path": [
+        ["M", 8, 19],
+        ["Q", 15, 32, 30, 27],
+        ["L", 35, 24],
+        ["L", 39, 27],
+        ["Q", 50, 30, 58, 21]
+      ]
+    },
+    {
+      "id": "nose",
+      "anchor": [55, 14],
+      "color": [255, 255, 255],
+      "fill": false,
+      "stroke": true,
+      "path": [
+        ["M", 53, 16],
+        ["Q", 54, 11, 58, 12]
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "id": "idle",
+      "duration": 3200,
+      "playback": "loop",
+      "tracks": [
+        {
+          "target": "eye",
+          "property": "scaleY",
+          "easing": "easeInOutCubic",
+          "keyframes": [
+            [0, 1.0],
+            [2800, 1.0],
+            [2920, 0.08],
+            [3000, 0.08],
+            [3200, 1.0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "duration": 1600,
+      "playback": "pingpong",
+      "tracks": [
+        {
+          "target": "eye",
+          "property": "scaleY",
+          "easing": "easeInOutCubic",
+          "keyframes": [
+            [0, 1.0],
+            [800, 0.4],
+            [1600, 1.0]
+          ]
+        },
+        {
+          "target": "mouth",
+          "property": "scaleY",
+          "easing": "easeInOutCubic",
+          "keyframes": [
+            [0, 1.0],
+            [800, 1.5],
+            [1600, 1.0]
+          ]
+        },
+        {
+          "target": "nose",
+          "property": "translateY",
+          "easing": "easeInOutCubic",
+          "keyframes": [
+            [0, 0],
+            [800, -2],
+            [1600, 0]
+          ]
+        }
+      ]
+    }
+  ]
+}
